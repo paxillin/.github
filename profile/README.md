@@ -1,13 +1,15 @@
 # 👋 Paxillin
 
-India’s networking platform where healthcare professionals connect with each other—not with patients—so doctors can collaborate, share expertise, and grow together.
+A networking platform for healthcare professionals in India.  
+Connect with peers, collaborate, and grow together — without patient-facing noise.
 
 ## 🚀 What We Do
 
-- **Build** a unified social and professional network for doctors and healthcare organizations—communities, groups, events, a verified directory, and tools that fit how medicine actually works.
-- **Focus** on meaningful connection: geographic toggling for local vs national reach, curated feeds, and engagement that rewards quality (including our Impact Score approach), not noise.
-- **Solve** fragmentation in how medical peers find each other, run CMEs and gatherings, and stay in sync—one ecosystem instead of scattered chats and ad-hoc invites.
+- Build a simple network for doctors and healthcare organizations  
+- Help professionals connect locally and across India  
+- Make it easy to share knowledge, host events, and collaborate  
 
 ## 🌱 Philosophy
 
-We believe India’s doctors are stronger when they are connected: a doctor-led network that shares knowledge, lifts collaboration, and keeps professional life in one trusted place. We build for healthcare professionals and organizations with products that are intuitive, respectful of boundaries, and aimed at long-term trust—not vanity metrics.
+We believe doctors do better when they’re connected.  
+Paxillin is built to be simple, trusted, and focused on real professional value — not noise.
