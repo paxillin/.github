@@ -1,4 +1,4 @@
-# 👋 Paxillin
+# 🧬 Paxillin
 
 A networking platform for healthcare professionals in India.  
 Connect with peers, collaborate, and grow together — without patient-facing noise.
